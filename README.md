@@ -1,8 +1,8 @@
-# entry-one-word-monday
+# entry-one-word-monday2
 
 [![make.fun · u-aldy998-one-word-monday-5ee29a92](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
-[![rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/moonic486/entry-one-word-monday/rank.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92/leaderboard)
-[![reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/moonic486/entry-one-word-monday/reward.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
+[![rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/moonic486/entry-one-word-monday2/rank.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92/leaderboard)
+[![reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/moonic486/entry-one-word-monday2/reward.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
 
 The single word "again" — Monday's whole here-we-go-again feeling compressed to one token.
 
